@@ -1,16 +1,17 @@
-## Hi there 👋
+# Yousof Rasouli
 
-<!--
-**yousofrasouli82/yousofrasouli82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a computer science graduate from the University of Mazandaran, focused on **data analysis and applied machine learning**. I use Python to explore datasets, evaluate models on held-out data, and document results so others can reproduce them.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Instagram Engagement Analysis
+
+For my undergraduate capstone, I analyzed 1.55 million records from a public social media dataset. I used XGBoost and feature ablation to compare how much different groups of inputs explained the recorded engagement score. On held-out data, activity features alone matched the full 12-feature model to four decimal places.
+
+[View the repository](https://github.com/yousofrasouli82/instagram-engagement) · [Read the technical report](https://github.com/yousofrasouli82/instagram-engagement/blob/main/docs/report.md)
+
+### Lexora
+
+I built a browser-based English study app for Persian speakers, with flashcards, spaced review, quizzes, and a 46-day study plan.
+
+[**Try Lexora**](https://yousofrasouli82.github.io/lexora/Lexora.html) · [View the source](https://github.com/yousofrasouli82/lexora)
