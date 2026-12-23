@@ -15,3 +15,9 @@ For my undergraduate capstone, I analyzed 1.55 million records from a public soc
 I built a browser-based English study app for Persian speakers, with flashcards, spaced review, quizzes, and a 46-day study plan.
 
 [**Try Lexora**](https://yousofrasouli82.github.io/lexora/Lexora.html) · [View the source](https://github.com/yousofrasouli82/lexora)
+
+## Research
+
+**FMCG Market Dynamics under Sustained External Pressures: A Decade-Long Longitudinal Analysis of Brand Performance in an Emerging Market**
+
+I contributed to the analysis of ten years of FMCG brand performance data and helped prepare the analytical outputs. Co-authored manuscript submitted to the *Journal of Business Research* in December 2026.
