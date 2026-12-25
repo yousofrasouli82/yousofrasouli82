@@ -20,4 +20,6 @@ I built a browser-based English study app for Persian speakers, with flashcards,
 
 **FMCG Market Dynamics under Sustained External Pressures: A Decade-Long Longitudinal Analysis of Brand Performance in an Emerging Market**
 
-I contributed to the analysis of ten years of FMCG brand performance data and helped prepare the analytical outputs. Co-authored manuscript submitted to the *Journal of Business Research* in December 2026.
+As a co-author, I helped analyze ten years of data on fast-moving consumer goods (FMCG) brands and prepare the results for the manuscript.
+
+We submitted the manuscript to the *Journal of Business Research* on December 16, 2026. Its status as of December 21, 2026 was **With Editor**.
